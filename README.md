@@ -357,6 +357,10 @@ And more!!
 
 - Feel free to enter any Google search query of your choice to obtain the most relevant and precise results.
 
+- Use this tool only on systems and domains you own or have explicit permission to assess.
+
+- Keep `--threads` and `--delay` conservative so you stay within Google API limits and avoid unnecessary load.
+
 
 - To ensure all results from your entered dorks are preserved, please specify your preferred output filename using the --output option (e.g., **--output filename.json**). Avoid running search queries without setting an output file to prevent loss of result data.
 
@@ -376,6 +380,5 @@ And more!!
 - - - 
 
 - If you encounter any issues or have questions about using this tool, please feel free to reach out. You can report bugs, request features, or ask for help by opening an issue on the GitHub repository or contacting the author directly.Your feedback is valuable and helps improve the tool for the community. 
-
 
 
